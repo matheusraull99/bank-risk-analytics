@@ -37,7 +37,7 @@ from sklearn.metrics import (average_precision_score, classification_report,
                              confusion_matrix, roc_auc_score)
 from sklearn.model_selection import train_test_split
 
-DATA_DIR = Path('/home/claude/bank-risk-analytics/data')
+DATA_DIR = Path('data')
 RAW_DIR = DATA_DIR / 'raw'
 PROCESSED_DIR = DATA_DIR / 'processed'
 

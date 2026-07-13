@@ -47,7 +47,7 @@ from sklearn.metrics import (average_precision_score, classification_report,
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
-DATA_DIR = Path('/home/claude/bank-risk-analytics/data')
+DATA_DIR = Path('data')
 RAW_DIR = DATA_DIR / 'raw'
 PROCESSED_DIR = DATA_DIR / 'processed'
 PROCESSED_DIR.mkdir(exist_ok=True)

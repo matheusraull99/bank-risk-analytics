@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-RAW_DIR = Path('/home/claude/bank-risk-analytics/data/raw')
+RAW_DIR = Path('data/raw')
 
 
 def load_data():

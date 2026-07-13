@@ -39,7 +39,7 @@ np.random.seed(42)
 N_CUSTOMERS = 30_000
 START_DATE = datetime(2023, 1, 1)
 END_DATE = datetime(2024, 12, 31)
-OUTPUT_DIR = Path('/home/claude/bank-risk-analytics/data/raw')
+OUTPUT_DIR = Path('data/raw')
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s | %(message)s', datefmt='%H:%M:%S')

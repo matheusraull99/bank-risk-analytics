@@ -8,9 +8,9 @@ import seaborn as sns
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-IMG = Path('/home/claude/bank-risk-analytics/images')
-RAW = Path('/home/claude/bank-risk-analytics/data/raw')
-PROC = Path('/home/claude/bank-risk-analytics/data/processed')
+IMG = Path('images')
+RAW = Path('data/raw')
+PROC = Path('data/processed')
 IMG.mkdir(exist_ok=True)
 
 sns.set_style('whitegrid')

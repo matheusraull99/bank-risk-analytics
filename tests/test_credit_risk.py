@@ -9,8 +9,8 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-RAW = Path('/home/claude/bank-risk-analytics/data/raw')
-PROCESSED = Path('/home/claude/bank-risk-analytics/data/processed')
+RAW = Path('data/raw')
+PROCESSED = Path('data/processed')
 
 
 @pytest.fixture(scope='module')
